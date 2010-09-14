@@ -1,4 +1,4 @@
-Welcome to the doctrine2 wiki!
+Welcome to the Doctrine 2 ORM Wiki!
 
 The Doctrine Project development workflow: [[Workflow]]
 The Doctrine Project build process: [[Build Process]]
