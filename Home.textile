@@ -2,7 +2,7 @@ Welcome to the Doctrine (2) ORM Wiki!
 
 h1. About
 
-The Doctrine (2) ORM is an object-relational mapper that aims to provide transparent object persistence for idiomatic, object-oriented PHP. It is very similar in nature and API to the "Java Persistence API":http://java.sun.com/javaee/technologies/persistence.jsp with a lot of PHP-specific features.
+The Doctrine (2) ORM is an object-relational mapper that aims to provide transparent object persistence for idiomatic, object-oriented PHP. It is very similar in nature and API to the "Java Persistence API":http://java.sun.com/javaee/technologies/persistence.jsp with a lot of PHP-specific features aiming at more simplicity and practicability for the PHP environment.
 
 h1. Links
 
