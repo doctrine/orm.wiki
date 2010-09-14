@@ -1,1 +1,10 @@
-Interested in contributing? Check out the "Contributors and Collaborators Guide":http://www.doctrine-project.org/contribute.
+Welcome to the Doctrine (2) ORM Wiki!
+
+h1. About
+
+The Doctrine (2) ORM is an object-relational mapper that aims to provide transparent object persistence for idiomatic, object-oriented PHP. It is very similar in nature and API to the "Java Persistence":http://java.sun.com/javaee/technologies/persistence.jsp API with a lot of PHP-specific features aiming at more simplicity and practicability for the PHP environment.
+
+h1. Links
+
+"Issue Tracker JIRA":http://www.doctrine-project.org/jira/browse/DBAL
+"Contributors and Collaborators Guide":http://www.doctrine-project.org/contribute.
