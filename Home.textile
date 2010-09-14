@@ -1,5 +1,6 @@
 Welcome to the Doctrine 2 ORM Wiki!
 
+Issue Tracker: "JIRA":http://www.doctrine-project.org/jira/browse/DDC
 The Doctrine Project development workflow: [[Workflow]]
 The Doctrine Project build process: [[Build Process]]
 The Doctrine Project dependency management: [[Project Dependencies]]
