@@ -1,4 +1,4 @@
-Welcome to the Doctrine 2 ORM Wiki!
+Welcome to the Doctrine (2) ORM Wiki!
 
 h1. About
 
